@@ -1,0 +1,13 @@
+machine_id,line_id,machine_type,material_id,criticality,rated_speed_rpm,state,planned_output_per_hour
+M-100,LINE-A,CNC,MAT-01,high,1394.8,running,8.6
+M-101,LINE-A,Press,MAT-01,standard,1138.4,running,8.6
+M-102,LINE-A,Welder,MAT-01,standard,1016.9,running,9.4
+M-103,LINE-A,Assembler,MAT-02,standard,700.7,attention,11.1
+M-104,LINE-B,CNC,MAT-02,high,1001.1,running,8.3
+M-105,LINE-B,Press,MAT-02,standard,973.0,running,9.8
+M-106,LINE-B,Welder,MAT-03,standard,1270.5,running,8.1
+M-107,LINE-B,Assembler,MAT-03,standard,1365.3,running,14.9
+M-108,LINE-C,CNC,MAT-03,high,1417.5,running,7.9
+M-109,LINE-C,Press,MAT-04,standard,1770.5,running,10.4
+M-110,LINE-C,Welder,MAT-04,standard,963.1,running,16.1
+M-111,LINE-C,Assembler,MAT-04,standard,1465.0,running,16.6

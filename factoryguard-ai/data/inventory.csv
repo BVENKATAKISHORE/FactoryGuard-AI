@@ -1,0 +1,5 @@
+material_id,description,quantity_on_hand,quantity_allocated,reorder_point,supplier_lead_time_days,unit_cost_usd
+MAT-01,Synthetic production material 1,326,43,138,12,7.74
+MAT-02,Synthetic production material 2,205,30,147,6,37.29
+MAT-03,Synthetic production material 3,281,24,142,12,19.41
+MAT-04,Synthetic production material 4,118,5,116,9,5.36

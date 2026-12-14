@@ -1,0 +1,13 @@
+maintenance_id,machine_id,last_service_at,days_since_maintenance,service_type,maintenance_due,work_order_status
+WO-M-100,M-100,2026-12-05T08:00:00+00:00,9,preventive,False,scheduled
+WO-M-101,M-101,2026-10-29T08:00:00+00:00,46,preventive,True,scheduled
+WO-M-102,M-102,2026-11-05T08:00:00+00:00,39,preventive,False,scheduled
+WO-M-103,M-103,2026-11-16T08:00:00+00:00,28,preventive,False,scheduled
+WO-M-104,M-104,2026-11-17T08:00:00+00:00,27,preventive,False,scheduled
+WO-M-105,M-105,2026-10-25T08:00:00+00:00,50,preventive,True,scheduled
+WO-M-106,M-106,2026-12-05T08:00:00+00:00,9,preventive,False,scheduled
+WO-M-107,M-107,2026-11-03T08:00:00+00:00,41,preventive,False,scheduled
+WO-M-108,M-108,2026-11-29T08:00:00+00:00,15,preventive,False,scheduled
+WO-M-109,M-109,2026-12-05T08:00:00+00:00,9,preventive,False,scheduled
+WO-M-110,M-110,2026-11-12T08:00:00+00:00,32,preventive,False,scheduled
+WO-M-111,M-111,2026-10-19T08:00:00+00:00,56,preventive,True,open
